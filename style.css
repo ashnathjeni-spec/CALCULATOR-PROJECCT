@@ -1,0 +1,74 @@
+
+.calculator-card {
+    width: 320px;
+    border: 2px solid #000000eb;
+}
+
+#display {
+    height: 100px;
+    background-color: #ffffff;
+    border: 1px solid #68b2fc;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding:10px;
+}
+
+button {
+    height: 30px;
+    font-weight: bold;
+}
+body {
+    background-color: #1a3a3a;
+    background-image: 
+        linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.math-heading {
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-bottom: 2px solid white;
+}
+
+.calculator-card {
+    width: 320px;
+    background-color: #ace2a4; 
+    border: 8px solid #059496; 
+    border-radius: 10px;
+}
+
+#display {
+    height: 65px;
+    background-color: #1e1e1e;
+    color: #ffffff; 
+    font-family: 'Courier New', monospace;
+    border: 2px solid #ffffff33;
+    box-shadow: inset 0 0 10px #000;
+}
+
+.btn-light {
+    background-color: #669c9d63;
+    border: 1px solid #999;
+}
+
+.btn-warning {
+    background-color: #87a6fb; 
+    color: #000;
+    border: 1px solid #b8860b;
+}
+
+.btn-danger {
+    background-color: #d32f2f; 
+}
+
+.btn-success {
+    background-color: #388e3c; 
+}
+
+button:hover {
+    filter: brightness(1.2);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
